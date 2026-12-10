@@ -1,7 +1,7 @@
 <?php
 
 try {
-  require_once "dbCnx.php";
+  require_once "./DataBase/dbCnx.php";
   $sql = 'SELECT * FROM etudiants;';
 } catch (PDOException $e) {
   echo $e->getMessage();
@@ -19,46 +19,8 @@ try {
   </head>
   <body>
     <section class="main-page">
-      <div class="main-box">
-        <div class="head">
-          <h1>Bonjour,</h1>
 
-          <p>
-            Un petit exercice pour ajouter, supprimer et afficher des étuidants.
-          </p>
-
-          <button onclick="afficherAddBox()">Ajouter</button>
-        </div>
-      </div>
-
-      <div class="add-box" id="add-box" hidden>
-        <h2 style="margin-bottom: 10px">Ajouter un étuidant</h2>
-
-        <form action="add.php" method="POST">
-          <label for="nom">Nom</label>
-          <input type="text" name="nom" id="nom" />
-
-          <label for="prenom">Prenom</label>
-          <input type="text" name="prenom" id="prenom" />
-
-          <label for="email">Email</label>
-          <input type="text" name="email" id="email" />
-
-          <div class="add-box-buttons">
-            <button
-              type="button"
-              onclick="cacherAddBox()"
-              class="add-box-button-reset"
-            >
-              Fermer
-            </button>
-            <button type="reset" class="add-box-button-reset">Annuler</button>
-            <button type="submit">Ajouter</button>
-          </div>
-        </form>
-      </div>
-
-      <div class="list-box">
+    <div class="list-box">
         <h2>Liste étudiants</h2>
         <table>
           <tr>
@@ -96,6 +58,34 @@ try {
           <?php } ?>
         </table>
       </div>
+      <button onclick="afficherAddBox()">Ajouter un étuidant</button>
+      
+      <div class="add-box" id="add-box" hidden>
+        <form action="add.php" method="POST">
+          <label for="nom">Nom</label>
+          <input type="text" name="nom" id="nom" />
+
+          <label for="prenom">Prenom</label>
+          <input type="text" name="prenom" id="prenom" />
+
+          <label for="email">Email</label>
+          <input type="text" name="email" id="email" />
+
+          <div class="add-box-buttons">
+            <button
+              type="button"
+              onclick="cacherAddBox()"
+              class="add-box-button-reset"
+            >
+              Fermer
+            </button>
+            <button type="reset" class="add-box-button-reset">Annuler</button>
+            <button type="submit">Ajouter</button>
+          </div>
+        </form>
+      </div>
+
+      
     </section>
 
     <script src="script.js"></script>

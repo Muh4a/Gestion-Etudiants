@@ -5,14 +5,14 @@ $prenom = $_POST["prenom"];
 $email = $_POST["email"];
 
 try {
-    require_once "dbCnx.php";
+    require_once "./DataBase/dbCnx.php";
     $add = "INSERT INTO etudiants (nom, prenom, email) VALUES (?, ?, ?);";
 
     $stmt = $pdo->prepare($add);
 
     $stmt->execute([$nom, $prenom, $email]);
 
-    header("Location: index.php");
+    header("Location: etudiants.php");
 
     die();
 } catch (PDOException $e) {
