@@ -26,22 +26,18 @@ L'accès à l'application est protégé par un système d'authentification.
 ```text
 Gestion-etudiants/
 │
-├── db/
-│   └── dbCnx.php
-│
-├── css/
+├── assets/
+│   │── script.js
 │   └── style.css
 │
-├── js/
-│   └── script.js
+├── DataBase/
+│   │── dbCnx.php
+│   └── gestion_etudiants.sql
 │
-├── index.php
-├── authentification.php
-├── logout.php
-├── etudiants.php
 ├── add.php
-├── update.php
 ├── delete.php
+├── etudiants.php
+├── update.php
 │
 └── README.md
 ```
