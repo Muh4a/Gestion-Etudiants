@@ -2,11 +2,7 @@
 
 try {
   require_once "dbCnx.php";
-  $sql = 'SELECT id, nom, prenom, email FROM etudiants;';
-  $pdo->setAttribute(
-        PDO::ATTR_ERRMODE,
-        PDO::ERRMODE_EXCEPTION
-    );
+  $sql = 'SELECT * FROM etudiants;';
 } catch (PDOException $e) {
   echo $e->getMessage();
 }
@@ -37,7 +33,8 @@ try {
 
       <div class="add-box" id="add-box" hidden>
         <h2 style="margin-bottom: 10px">Ajouter un étuidant</h2>
-        <form action="formhandler.php" method="POST">
+
+        <form action="add.php" method="POST">
           <label for="nom">Nom</label>
           <input type="text" name="nom" id="nom" />
 
@@ -86,13 +83,14 @@ try {
               <?php echo $row['email']; ?>
             </td>
             <td class="actions">
-                <button type="button" class="btn-modifier">
-                    Modifier
-                </button>
-
-                <button type="button" class="btn-supprimer">
-                    Supprimer
-                </button>
+                <form action="update.php" method="POST">
+                  <input type="hidden" name="id" value="<?= $row['id'] ?>">
+                  <button type="submit" class="btn-modifier">Modifier</button>
+                </form>
+                <form action="delete.php" method="POST">
+                  <input type="hidden" name="id" value="<?= $row['id'] ?>">
+                  <button type="submit" class="btn-supprimer">Supprimer</button>
+                </form>
             </td>
           </tr>
           <?php } ?>
