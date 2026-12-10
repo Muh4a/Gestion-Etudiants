@@ -45,7 +45,7 @@ try {
               <?php echo $row['email']; ?>
             </td>
             <td class="actions">
-                <form action="update.php" method="POST">
+                <form action="updateForm.php" method="POST">
                   <input type="hidden" name="id" value="<?= $row['id'] ?>">
                   <button type="submit" class="btn-modifier">Modifier</button>
                 </form>
@@ -59,7 +59,7 @@ try {
         </table>
       </div>
       <button onclick="afficherAddBox()">Ajouter un étuidant</button>
-      
+
       <div class="add-box" id="add-box" hidden>
         <form action="add.php" method="POST">
           <label for="nom">Nom</label>

@@ -1,6 +1,5 @@
 <?php
 
-
 $id = $_POST['id'];
 try {
     require_once "./DataBase/dbCnx.php";
