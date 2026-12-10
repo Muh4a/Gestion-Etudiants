@@ -1,0 +1,221 @@
+/* ==========================
+   RÉINITIALISATION
+========================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+/* ==========================
+   PAGE PRINCIPALE
+========================== */
+
+.main-page {
+  min-height: 100vh;
+  width: 100%;
+  padding: 40px 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+
+/* ==========================
+   BLOCS PRINCIPAUX
+========================== */
+
+.main-box,
+.add-box,
+.list-box {
+  width: 100%;
+  max-width: 750px;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+/* ==========================
+   EN-TÊTE
+========================== */
+
+.head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 15px;
+}
+
+.head h1 {
+  font-size: 30px;
+  color: #0f172a;
+}
+
+.head p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* ==========================
+   TITRES
+========================== */
+
+.add-box h2,
+.list-box h2 {
+  font-size: 21px;
+  margin-bottom: 20px;
+  color: #0f172a;
+}
+
+/* ==========================
+   BOUTONS
+========================== */
+
+button {
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* ==========================
+   FORMULAIRE
+========================== */
+
+.add-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.add-box label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.add-box input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.add-box input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* ==========================
+   BOUTONS DU FORMULAIRE
+========================== */
+
+.add-box-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.add-box-buttons button {
+  flex: 1;
+}
+
+.add-box-buttons .add-box-button-reset {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.add-box-buttons .add-box-button-reset:hover {
+  background: #cbd5e1;
+}
+
+/* ==========================
+   TABLEAU DES ÉTUDIANTS
+========================== */
+
+.list-box {
+  overflow-x: auto;
+}
+
+.list-box table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.list-box th {
+  background: #f1f5f9;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 15px;
+}
+
+.list-box td {
+  padding: 15px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+  color: #475569;
+}
+
+.list-box tr:hover td {
+  background: #f8fafc;
+}
+
+.list-box tr:last-child td {
+  border-bottom: none;
+}
+
+/* Colonne Actions */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Bouton Modifier */
+.btn-modifier {
+  background: #2563eb;
+  padding: 8px 14px;
+  font-size: 13px;
+}
+
+.btn-modifier:hover {
+  background: #1d4ed8;
+}
+
+/* Bouton Supprimer */
+.btn-supprimer {
+  background: #dc2626;
+  padding: 8px 14px;
+  font-size: 13px;
+}
+
+.btn-supprimer:hover {
+  background: #b91c1c;
+}
