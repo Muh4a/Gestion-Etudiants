@@ -15,7 +15,7 @@ try {
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Etudiants</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="assets/style.css" />
   </head>
   <body>
     <section class="main-page">
@@ -63,13 +63,13 @@ try {
       <div class="add-box" id="add-box" hidden>
         <form action="add.php" method="POST">
           <label for="nom">Nom</label>
-          <input type="text" name="nom" id="nom" />
+          <input type="text" name="nom" id="nom" required/>
 
           <label for="prenom">Prenom</label>
-          <input type="text" name="prenom" id="prenom" />
+          <input type="text" name="prenom" id="prenom" required/>
 
           <label for="email">Email</label>
-          <input type="text" name="email" id="email" />
+          <input type="text" name="email" id="email" required/>
 
           <div class="add-box-buttons">
             <button
@@ -88,6 +88,6 @@ try {
       
     </section>
 
-    <script src="script.js"></script>
+    <script src="assets/script.js"></script>
   </body>
 </html>

@@ -2,7 +2,7 @@
 
 $id = $_POST['id'];
 try {
-    require_once "./DataBase/dbCnx.php";
+    require_once "DataBase/dbCnx.php";
     $delete = 'DELETE FROM etudiants WHERE id=?';
     $stmt = $pdo->prepare($delete);
 

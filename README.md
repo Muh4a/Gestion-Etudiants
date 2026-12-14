@@ -52,7 +52,7 @@ Gestion-etudiants/
 6. Ouvrir le navigateur et accéder à :
 
 ```text
-http://localhost/Gestion-etudiants/
+http://localhost/Gestion%20etudiants%20(CRUD)/etudiants.php
 ```
 
 ## Auteur

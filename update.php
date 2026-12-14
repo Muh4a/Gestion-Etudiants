@@ -6,7 +6,7 @@ $prenom = $_POST['prenom'];
 $email = $_POST['email'];
 
 try {
-    require_once "./DataBase/dbCnx.php";
+    require_once "DataBase/dbCnx.php";
 
     $update = "UPDATE etudiants 
            SET nom = ?, prenom = ?, email = ? 

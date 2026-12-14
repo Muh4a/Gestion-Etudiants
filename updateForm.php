@@ -1,5 +1,5 @@
 <?php
-require_once "./DataBase/dbCnx.php";
+require_once "DataBase/dbCnx.php";
 
 $id = $_POST['id'];
 
@@ -15,7 +15,7 @@ $etudiant = $stmt->fetch();
 <head>
     <meta charset="UTF-8">
     <title>Modifier étudiant</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
   <section class="main-page">

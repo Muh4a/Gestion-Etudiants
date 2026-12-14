@@ -5,7 +5,7 @@ $prenom = $_POST["prenom"];
 $email = $_POST["email"];
 
 try {
-    require_once "./DataBase/dbCnx.php";
+    require_once "DataBase/dbCnx.php";
     $add = "INSERT INTO etudiants (nom, prenom, email) VALUES (?, ?, ?);";
 
     $stmt = $pdo->prepare($add);
