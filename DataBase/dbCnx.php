@@ -3,7 +3,7 @@
 $host = "localhost";
 $dbname = "gestion_etudiants";
 $dbuser = "root";
-$password = "";
+$dbpassword = "";
 
 $dsn = "mysql:host=$host;dbname=$dbname";
 
@@ -11,7 +11,7 @@ try {
     $pdo = new PDO(
         $dsn,
         $dbuser,
-        $password
+        $dbpassword
     );
     $pdo->setAttribute(
         PDO::ATTR_ERRMODE,

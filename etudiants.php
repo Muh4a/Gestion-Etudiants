@@ -19,8 +19,7 @@ try {
   </head>
   <body>
     <section class="main-page">
-
-    <div class="list-box">
+      <div class="list-box">
         <h2>Liste étudiants</h2>
         <table>
           <tr>
